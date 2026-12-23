@@ -1,1 +1,1 @@
-"# Cynaris AI/ML Internship" 
+# Cynaris AI/ML Internship 
